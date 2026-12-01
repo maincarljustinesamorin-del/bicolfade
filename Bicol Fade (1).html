@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bicol Fade</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#F5F7FA; --ink:#0F2540; --muted:#52627a; --red:#C8102E; --blue:#3A6EA5; --card:#E6EBF2;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F2540;--ink:#F5F7FA;--muted:#A9B7CC;--card:#17335A}}
+:root[data-theme="dark"]{--bg:#0F2540;--ink:#F5F7FA;--muted:#A9B7CC;--card:#17335A}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.6}
+main{max-width:34rem;margin:0 auto;padding:0 1.25rem 3rem}
+.pole{height:18px;margin:0 -1.25rem;background:repeating-linear-gradient(-45deg,var(--red) 0 14px,var(--bg) 14px 28px,var(--blue) 28px 42px,var(--bg) 42px 56px);background-size:80px 100%;animation:spin 3s linear infinite}
+@keyframes spin{to{background-position:80px 0}}
+@media (prefers-reduced-motion:reduce){.pole{animation:none}}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(4rem,22vw,7rem);line-height:.92;margin:2.5rem 0 1rem;letter-spacing:.01em}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:1.6rem;margin:2.5rem 0 .5rem}
+p{margin:0 0 1rem;max-width:60ch}
+.lead{font-size:1.15rem}
+.muted{color:var(--muted)}
+.empty{background:var(--card);border-left:6px solid var(--red);padding:1rem 1.1rem;border-radius:4px}
+.btn{display:inline-block;margin-top:.5rem;padding:.9rem 1.4rem;background:var(--red);color:#fff;font-weight:600;border-radius:4px;text-decoration:none}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+footer{margin-top:3rem;font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<div class="pole" aria-hidden="true"></div>
+<h1>Bicol<br>Fade</h1>
+<p class="lead">Clean fades from Polangui, Albay.</p>
+<p>I’m a new barber and I’m getting better with every cut. Message me to book.</p>
+
+<h2>Where</h2>
+<p>Polangui, Albay</p>
+
+<h2>My work</h2>
+<div class="empty">
+<p style="margin:0">My first cuts will show up here. Check back soon.</p>
+</div>
+
+<h2>Book a cut</h2>
+<p class="muted">Send me a message on Facebook to set a time.</p>
+<a class="btn" href="https://www.facebook.com/profile.php?id=61597289632534" target="_blank" rel="noopener">Message me on Facebook</a>
+
+<footer>© Bicol Fade</footer>
+</main>
+</body>
+</html>
